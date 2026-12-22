@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create account | SwapSkill</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/app.js" defer></script>
+</head>
+<body class="auth-page">
+  <a class="brand auth-brand" href="/">✳ SwapSkill</a>
+  <main class="auth-card">
+    <p class="eyebrow">START YOUR SWAP</p>
+    <h1>Make room<br>to <span>grow.</span></h1>
+    <p class="muted">Create your account and meet your next learning partner.</p>
+    <form id="registerForm">
+      <label for="name">Full name</label>
+      <input id="name" name="name" type="text" placeholder="Your name" minlength="2" required>
+      <label for="email">Email address</label>
+      <input id="email" name="email" type="email" placeholder="you@example.com" required>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" placeholder="At least 6 characters" minlength="6" required>
+      <button class="button button-full" type="submit">Create account →</button>
+      <p class="form-message" id="formMessage" role="status"></p>
+    </form>
+    <p class="auth-switch">Already a member? <a href="/login.html">Log in</a></p>
+  </main>
+</body>
+</html>

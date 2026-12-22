@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover members | SwapSkill</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/app.js" defer></script>
+</head>
+<body>
+  <nav class="navbar">
+    <a class="brand" href="/">✳ SwapSkill</a>
+    <div class="nav-links"><a href="/dashboard.html">Dashboard</a><button class="button button-light" id="logoutButton" type="button">Log out</button></div>
+  </nav>
+  <main class="page-container">
+    <p class="eyebrow">THE COMMUNITY</p>
+    <h1 class="page-title">Find your next <span>skill swap.</span></h1>
+    <p class="muted">Search for people who can teach what you want to learn.</p>
+    <div class="search-row">
+      <input id="searchInput" type="search" placeholder="Search by name or skill...">
+      <button class="button" id="searchButton" type="button">Search</button>
+    </div>
+    <p class="form-message" id="discoverMessage" role="status"></p>
+    <div id="memberCards" class="member-grid"><p class="muted">Loading community...</p></div>
+  </main>
+</body>
+</html>

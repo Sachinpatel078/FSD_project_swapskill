@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | SwapSkill</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/app.js" defer></script>
+</head>
+<body>
+  <nav class="navbar">
+    <a class="brand" href="/">✳ SwapSkill</a>
+    <div class="nav-links"><a href="/discover.html">Discover</a><button class="button button-light" id="logoutButton" type="button">Log out</button></div>
+  </nav>
+  <main class="page-container">
+    <p class="eyebrow">YOUR LEARNING SPACE</p>
+    <h1 class="page-title">Hey, <span id="welcomeName">Learner</span> ✦</h1>
+    <p class="muted">Keep your profile updated to find better skill matches.</p>
+
+    <div class="dashboard-grid">
+      <section class="content-card">
+        <h2>Your skill profile</h2>
+        <form id="profileForm">
+          <label for="teach">Skills I can teach <small>Separate skills with commas</small></label>
+          <input id="teach" type="text" placeholder="Python, UI Design, Excel">
+          <label for="learn">Skills I want to learn <small>Separate skills with commas</small></label>
+          <input id="learn" type="text" placeholder="Photography, Public Speaking">
+          <label for="bio">About me</label>
+          <textarea id="bio" rows="4" maxlength="300" placeholder="Tell the community a little about yourself..."></textarea>
+          <button class="button" type="submit">Save profile</button>
+          <p class="form-message" id="profileMessage" role="status"></p>
+        </form>
+      </section>
+
+      <aside class="content-card activity-card">
+        <h2>Your learning snapshot</h2>
+        <div class="stats-row">
+          <div><strong id="teachCount">0</strong><span>Teach</span></div>
+          <div><strong id="learnCount">0</strong><span>Learn</span></div>
+        </div>
+        <div class="tip-box">✦ <strong>Keep exploring</strong><p>Find someone who knows the skill you want to learn.</p></div>
+        <a class="button button-full" href="/discover.html">Find a skill match ↗</a>
+        <h3 class="subheading">Your requests</h3>
+        <div id="requestList" class="request-list"><p class="muted">Loading requests...</p></div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
